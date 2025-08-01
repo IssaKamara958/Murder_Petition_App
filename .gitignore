@@ -1,0 +1,15 @@
+# Ignore backend env
+/server/.env
+
+# Ignore node_modules in backend and frontend
+/server/node_modules
+/client/node_modules
+
+# Ignore build artifacts (React)
+/client/build
+
+# MacOS files
+.DS_Store
+
+# Logs
+*.log
